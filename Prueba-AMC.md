@@ -1,0 +1,1 @@
+https://www.google.com.co/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&ved=2ahUKEwj0n6Xx6dTdAhXBuFMKHXZwDFEQjRx6BAgBEAU&url=https%3A%2F%2Finvestigaciondeoperacionesunounivia.wordpress.com%2F2015%2F05%2F20%2Fmodelo-de-programacion-lineal-con-dos-variables%2F&psig=AOvVaw1l0SRzGm7QkXzGqLckkkD3&ust=1537919268699841
