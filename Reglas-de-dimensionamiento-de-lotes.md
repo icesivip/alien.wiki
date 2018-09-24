@@ -47,3 +47,23 @@ _**(L4L) Lote por lote:**_ también llamado cantidad discreta de pedido.  Genera
 
 Este es el modelo de control de inventario predilecto al aplicar programas MPS y MRP y es totalmente compatible que los sistemas de producción enfocados en el proceso.
 
+
+_**(POS) Períodos de suministro:**_ El tamaño del lote será igual a los requisitos netos para un número determinado de períodos (por ejemplo, semanas) en el futuro
+
+_**(POQ) cantidad de orden de período:**_ El modelo de Lote Económico con Producción y Consumo Simultaneo (POQ) considera supuestos similares al Modelo de Cantidad Económica de Pedido (EOQ), sin embargo, asume que el re abastecimiento y consumo se realiza de forma simultánea durante un período de tiempo determinado luego del cual sólo se consume (demanda) a una tasa fija.  Usa EOQ para calcular un número fijo de requisitos de período para incluir en cada orden. POQ = EOQ / Promedio de uso del período (en caso de fracción, redondee al número más cercano).
+
+_**(LUC) Costo unitario menor:**_ Es una técnica que consiste en agregar el ordenamiento y costo de inventario para cada tamaño de lote de prueba y dividir por el número de unidades en cada tamaño de lote, seleccionando el tamaño del lote con el costo unitario más bajo.
+
+_**(LTC) Menos costo total**_: corresponde a una técnica iterativa que compara los costos de emisión de pedidos y costos de almacenamiento de inventario para distintos tamaños de pedidos y selecciona aquel pedido donde la diferencia (en valor absoluto) sea menor. El procedimiento se realiza las veces que sea necesario hasta lograr satisfacer las necesidades de los períodos que se encuentren en el horizonte de planificación.
+* Comparación del costo de mantenimiento y el costo de pedido para varios tamaños de lote.
+* Selecciona el lote donde estos costos son casi iguales.
+
+para la demanda dependiente, el costo total es discreto y el costo total mínimo durante el período de planificación generalmente ocurre en el punto más cercano al saldo del costo de mantenimiento y los costos de pedido
+
+
+_**(PPB) Balance de período parcial:**_ variación de LTC con mirada hacia delante / hacia atrás. Los pasos son los siguientes:
+1. calcular el período parcial económico (PPE) EPP = (costo de pedido) / (costo de mantenimiento / unidad / período)
+2. agregue requisitos período por período hasta que los períodos parciales generados se aproximen al EPP.
+
+
+
