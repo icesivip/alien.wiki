@@ -28,5 +28,22 @@ Como consecuencia de estos supuestos:
 1. No habrá escasez de existencias.
 2. La cantidad óptima que pedir será constante.
 
+![Formula EOQ# ](https://www.gestiondeoperaciones.net/wp-content/uploads/2015/05/deduccion-formula-eoq.gif)
 
+D= Annual demand for the item
+
+Q= Orden quantity
+
+S= Cost of orden preparation 
+
+H= Inventory carrting cost per unit per year
+
+_**(L4L) Lote por lote:**_ también llamado cantidad discreta de pedido.  Genera pedidos planificados en consultas igual a los requisitos netos en cada período, minimizando así los costos de mantenimiento del inventario. Se caracteriza por:
+
+* no tener inventario adicional disponible 
+* ser utilizado para alimentos o artículos perecederos para los cuales el mercado fluctúa ampliamente.
+* Produce exactamente lo necesario sin tener que trasladar inventario a periodos futuros
+* Deprecia los costos y las restricciones de capacidad de ordenar
+
+Este es el modelo de control de inventario predilecto al aplicar programas MPS y MRP y es totalmente compatible que los sistemas de producción enfocados en el proceso.
 
