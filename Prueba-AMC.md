@@ -1,1 +1,1 @@
-![](https://www.google.com.co/search?q=imagen+Programacion+lineal&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjK_d_s6dTdAhXRqlMKHWiHCdEQ_AUICigB&biw=1920&bih=969#imgrc=jYyuHkyqmf_3xM:)
+Método SIMPLEX
