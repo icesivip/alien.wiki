@@ -2,7 +2,7 @@
 <ol>
 <li><a href ="">Introduction</a></li>
 <ol>
-<li><a href ="">Importance of Having Code Conventions</a></li>
+<li><a href ="">Importance of having Code Conventions</a></li>
 <li><a href ="">Acknowledgments</a></li>
 </ol>
 
@@ -13,7 +13,7 @@
 
 <li><a href ="">File Structure</a></li>
 <ol>
-<li><a href ="">License or Copyright information, if present</a></li>
+<li><a href ="">License or Copyright Information (if present)</a></li>
 <li><a href ="">Java Source Files</a></li>
 <ol>
 <li><a href ="">Beginning Comments</a></li>
@@ -29,7 +29,7 @@
 
 
 
-<li><a href = "#bibliografía">Bibliography</a></li>
+<li><a href = "#bibliography">Bibliography</a></li>
 </ol>
 
 
