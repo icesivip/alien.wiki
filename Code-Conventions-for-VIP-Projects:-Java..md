@@ -16,13 +16,16 @@
 <li><a href ="">License or Copyright information, if present</a></li>
 <li><a href ="">Java Source Files</a></li>
 <ol>
+<li><a href ="">Beginning Comments</a></li>
 <li><a href ="">Package and Important Statements</a></li>
 <li><a href ="">Class and Interface Statements</a></li>
 </ol>
 </ol>
 
-
-
+<li><a href ="">Formatting</a></li>
+<ol>
+<li><a href =""></a></li>
+</ol>
 
 
 
