@@ -1,1 +1,0 @@
-![](https://i0.wp.com/www.alkanatur.cl/wp-content/uploads/2017/06/prueba.jpg?ssl=1)
