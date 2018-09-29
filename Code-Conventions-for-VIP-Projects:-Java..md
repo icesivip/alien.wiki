@@ -11,27 +11,48 @@
 <li><a href ="">File Names and Suffixes</a></li>
 </ol>
 
-<li><a href ="">File Structure</a></li>
+<li><a href ="#file-structure">File Structure</a></li>
 <ol>
-<li><a href ="">License or Copyright Information (if present)</a></li>
-<li><a href ="">Java Source Files</a></li>
+<li><a href ="#license-or-copyright-information-if-present">License or Copyright Information (if present)</a></li>
+<li><a href ="#java-source-files">Java Source Files</a></li>
 <ol>
-<li><a href ="">Beginning Comments</a></li>
-<li><a href ="">Package and Important Statements</a></li>
-<li><a href ="">Class and Interface Statements</a></li>
+<li><a href ="#beginning-comments">Beginning Comments</a></li>
+<li><a href ="#package-and-important-statements">Package and Important Statements</a></li>
+<li><a href ="#class-and-interface-statements">Class and Interface Statements</a></li>
 </ol>
 </ol>
 
-<li><a href ="">Formatting</a></li>
+<li><a href ="#formatting">Formatting</a></li>
 <ol>
+<li><a href ="">Braces</a></li>
+
 <li><a href =""></a></li>
 </ol>
-
-
 
 <li><a href = "#bibliography">Bibliography</a></li>
 </ol>
 
+## File Structure
+### License or Copyright Information (if present)
+### Java Source Files
+#### Beginning Comments
+#### Package and Important Statements
+#### Class and Interface Statements
 
-### Bibliography
+
+## Formatting
+### Braces
+#### Where to use braces
+#### Empty blocks
+#### Nonempty blocks
+
+### Block Identation
+### Lines
+#### One statement per line
+#### Line length
+#### Line wrapping
+
+### Whitespace
+
+## Bibliography
 [1] 
