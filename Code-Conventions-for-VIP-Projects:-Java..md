@@ -1,10 +1,12 @@
-## Content
+# Content
 <ol>
 <li><a href ="">Introduction</a></li>
 <ol>
 <li><a href ="">Importance of having Code Conventions</a></li>
 <li><a href ="">Acknowledgments</a></li>
 </ol>
+
+<li><a href ="">Generalities</a></li>
 
 <li><a href ="">File Basics</a></li>
 <ol>
@@ -25,6 +27,7 @@
 <li><a href ="#formatting">Formatting</a></li>
 <ol>
 <li><a href ="">Braces</a></li>
+<li><a href ="">Block Identatio</a></li>
 
 <li><a href =""></a></li>
 </ol>
@@ -32,27 +35,30 @@
 <li><a href = "#bibliography">Bibliography</a></li>
 </ol>
 
-## File Structure
-### License or Copyright Information (if present)
-### Java Source Files
-#### Beginning Comments
-#### Package and Important Statements
-#### Class and Interface Statements
+# Generalities
+# File Structure
+## License or Copyright Information (if present)
+## Java Source Files
+### Beginning Comments
+### Package and Important Statements
+### Class and Interface Statements
 
 
-## Formatting
-### Braces
-#### Where to use braces
-#### Empty blocks
-#### Nonempty blocks
+# Formatting
+## Braces
+### Where to use braces
+### Empty blocks
+### Nonempty blocks
 
-### Block Identation
-### Lines
-#### One statement per line
-#### Line length
-#### Line wrapping
+## Block Identation
+## Lines
+### One statement per line
+### Line length
+### Line wrapping
 
-### Whitespace
+## Whitespace
 
-## Bibliography
-[1] 
+# Bibliography
+
+[1] Reference 1 <br/>
+[2] Reference 2
