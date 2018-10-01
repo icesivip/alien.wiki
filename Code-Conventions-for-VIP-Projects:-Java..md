@@ -52,7 +52,7 @@
 <ol>
 <li><a href = "#number-per-line">Number per Line</a></li>
 <li><a href = "#initialization"></a>Initialization</li>
-<li><a href = "#">placement</a>placement</li>
+<li><a href = "#placement">Placement</a></li>
 </ol>
 
 
