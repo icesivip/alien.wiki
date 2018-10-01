@@ -1,18 +1,20 @@
-# MRP
+# **MRP**
 (Manuel)
 
-## Objectives 
+## **Objectives **
 
 (Manuel)
 
-## The Dependent and Independent Demand
+## **The Dependent and Independent Demand**
 
 (Manuel) 
 
-## MRP System
+## **MRP System**
 ![](https://nptel.ac.in/courses/112107142/part3/mrp/image/fig1.jpg)
 
-### Master Production Schedule (MPS)
+### MRP Inputs:
+
+### _Master Production Schedule (MPS)_
 
 The master production schedule expresses how much of each item is wanted and when it is wanted.
 
@@ -20,16 +22,26 @@ MPS is designed to meet the market demand (both the firm orders and forecasted d
 
 MRP takes the master schedule for end items and translates it into individual time-phased component requirements.
 
-### Inventory Status Record
+### _Inventory Status Record_
 
 The inventory status records contain the status of all items in inventory, including on hand inventory and scheduled receipts. These records must be kept up to date, with each receipt, disbursement, or withdrawal documented to maintain record integrity.
 
 MRP will determine from the master production schedule and the product structure records the gross component requirements; the gross component requirements will be reduced by the available inventory as indicated in the inventory status records.
 
 
-### Bill Of Material (BOM)
+### _Bill Of Material (BOM)_
 The product structure records, also known as bill of material records (BOM), contain information on every item or assembly required to produce end items. 
 Information on each item, such as part number, description, quantity per assembly, next higher assembly, lead times, and quantity per end item, must be available.
+
+### MRP Outputs:
+
+MRP logic processes the available information and gives information about the following:
+
+_Planned Orders Receipts_: This is the order quantity of an item that is planned to be ordered so that it is received at the beginning of the period under consideration to meet the net requirements of that period. This order has not yet been placed and will be placed in future.
+
+_Planned Order Release_: This is the order quantity of an item that is planned to be ordered in the planned time period for this order that will ensure that the item is received when needed. Planned order release is determined by offsetting the planned order receipt by procurement lead time of that item.
+
+_Order Rescheduling_: This highlight the need of any expediting, de-expediting, and cancellation of open orders etc. in case of unexpected situations.
 
 ### Level of an Item
 
@@ -37,13 +49,13 @@ The level of an item is the maximum number of stages of assembly required to get
 
 
 
-## MRP Extensions 
+## **MRP Extensions **
 
 (Mafe)
 
 
 > Gallego G., Material Requirement Planning, Columbia University, Obtained from: http://www.columbia.edu/~gmg2/4000/pdf/lect_06.pdf
 
-> National Programme on Technology Enchanced Learning, MRP Objectives, Obtained from: > https://nptel.ac.in/courses/112107142/34
-
 > Heizer J. & Redner B., Principles of Operations Management, Chapter 14
+
+> National Programme on Technology Enchanced Learning, MRP Objectives, Obtained from: https://nptel.ac.in/courses/112107142/34
