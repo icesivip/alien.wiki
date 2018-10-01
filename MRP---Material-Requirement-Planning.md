@@ -3,14 +3,42 @@
 
 ## Objectives 
 
-
-
+(Manuel)
 
 ## The Dependent and Independent Demand
 
-## MRP System
-![](https://nptel.ac.in/courses/112107142/part3/mrp/fig1.htm)
-## Bill Of Material (BOM)
+(Manuel) 
 
+## MRP System
+![](https://nptel.ac.in/courses/112107142/part3/mrp/image/fig1.jpg)
+
+### Master Production Schedule (MPS)
+
+The master production schedule expresses how much of each item is wanted and when it is wanted.
+
+MPS is designed to meet the market demand (both the firm orders and forecasted demand) in future in the taken planning horizon. MPS mainly depicts the detailed delivery schedule of the end products. However, orders for replacement components can also be included in it to make it more comprehensive. 
+
+MRP takes the master schedule for end items and translates it into individual time-phased component requirements.
+
+### Inventory Status Record
+
+The inventory status records contain the status of all items in inventory, including on hand inventory and scheduled receipts. These records must be kept up to date, with each receipt, disbursement, or withdrawal documented to maintain record integrity.
+
+MRP will determine from the master production schedule and the product structure records the gross component requirements; the gross component requirements will be reduced by the available inventory as indicated in the inventory status records.
+
+
+### Bill Of Material (BOM)
+The product structure records, also known as bill of material records (BOM), contain information on every item or assembly required to produce end items. 
+Information on each item, such as part number, description, quantity per assembly, next higher assembly, lead times, and quantity per end item, must be available.
+
+### Level of an Item
+
+The level of an item is the maximum number of stages of assembly required to get the item into an end product.
+
+
+
+## MRP Extensions 
+
+(Mafe)
 
 
