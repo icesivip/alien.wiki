@@ -1,3 +1,3 @@
+What is it?
 
-
-hola
+It is an analithic method for solving problems of linear programming using algebraic operations. 
