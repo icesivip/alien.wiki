@@ -42,6 +42,8 @@ The level of an item is the maximum number of stages of assembly required to get
 (Mafe)
 
 
-> Gallego G., Material Requirement Planning, Columbia University, Obtained from: http://www.columbia.edu/~gmg2/4000/pdf/lect_06.pdf
-> National Programme on Technology Enchanced Learning, MRP Objectives, Obtained from: https://nptel.ac.in/courses/112107142/34
+> Gallego G., Material Requirement Planning, Columbia University, Obtained from: >http://www.columbia.edu/~gmg2/4000/pdf/lect_06.pdf
+
+> National Programme on Technology Enchanced Learning, MRP Objectives, Obtained from: > >https://nptel.ac.in/courses/112107142/34
+
 > Heizer J. & Redner B., Principles of Operations Management, Chapter 14
