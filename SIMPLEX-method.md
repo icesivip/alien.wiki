@@ -4,3 +4,4 @@ It is an analithic method for solving problems of linear programming using algeb
 
 Process:
 
+![](file:///C:/Users/98092663914/Desktop/Diagrama%20de%20flujo.pdf)
