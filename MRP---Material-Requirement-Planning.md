@@ -51,7 +51,28 @@ The level of an item is the maximum number of stages of assembly required to get
 
 ## **MRP Extensions **
 
-(Mafe)
+### **MRP II - Planning of Manufacturing Resources**
+
+The MRP II connects the data thrown by the MRP with the financial system of the company.
+
+The report issued by the MRP II not only shows the planning of material resources but also allows to visualize monetary data of the raw material and labor required.
+
+### **Closed cycle MRP**
+
+MRP system that feeds back the programming from the inventory control system. Provides information to the capacity plan, master production schedule and production plan.
+
+### **Capacity planning**
+
+Feedback about the workloads of a certain area in order to balance accomplish all the tasks that have been assigned.
+
+
+
+
+
+
+
+
+Mate
 
 
 > Gallego G., Material Requirement Planning, Columbia University, Obtained from: http://www.columbia.edu/~gmg2/4000/pdf/lect_06.pdf
