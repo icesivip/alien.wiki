@@ -8,8 +8,6 @@ It is an analithic method for solving problems of linear programming using algeb
 
 *  **Optimal solution**
 
-*  **Canonical tableau**
-
 *  **Slack Variable**
 
 It is added to a less than or equal constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
