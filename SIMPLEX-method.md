@@ -13,7 +13,8 @@ It is an analithic method for solving problems of linear programming using algeb
 It is added to a less than or equal constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
 
 *  **Surplus Variable**
-This tyoe of variable is also called ‘Negative Slack Variable’. It is added to greater than or equal  constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
+
+This tyPe of variable is also called ‘Negative Slack Variable’. It is added to greater than or equal  constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
 
 *  **Artificial Variable**
 
