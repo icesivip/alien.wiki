@@ -1,4 +1,4 @@
-##**SIMPLEX METHOD**
+## **SIMPLEX METHOD**
 
 **What is it?**
 
