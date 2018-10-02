@@ -22,3 +22,5 @@ This type of variable is used in the "Big M Method" and it is added to greater t
 
 This method applies to problems with "greater-than" and "equality" constraints. It does so by associating the constraints with large negative constants which would not be part of any optimal solution, if it exists.
 
+https://www.youtube.com/watch?v=pVWsXZh81IU
+minute 3
