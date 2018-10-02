@@ -8,13 +8,14 @@ It is an analithic method for solving problems of linear programming using algeb
 
 **Canonical tableau**
 
-**Slack Variable**
+**Slack Variables**
 
 It is added to a less than or equal constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
 
-**Surplus Variable**
+**Surplus Variables**
+These variables are also called ‘Negative Slack Variables’.
 
-**Artificial Variable**
+**Artificial Variables**
 
 This type of variable is used in the "Big M Method" and it is added to greater than or equal and equality constraints to get an initial solution to an LP problem.
 
