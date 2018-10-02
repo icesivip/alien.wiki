@@ -1,6 +1,19 @@
-What is it?
+**What is it?**
 
 It is an analithic method for solving problems of linear programming using algebraic operations. This method provides a  strategy for evaluating the feasible results finding the optimal value of the objective function.
+
+**Optimal solution**
+**Canonical tableau**
+**Slack Variable**
+It is added to a less than or equal constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
+**Surplus Variable**
+**Artificial Variable**
+This type of variable is used in the "Big M Method" and it is added to greater than or equal and equality constraints to get an initial solution to an LP problem.
+**Feasible solution**
+
+**Big M Method**
+
+This method applies to problems with "greater-than" and "equality" constraints. It does so by associating the constraints with large negative constants which would not be part of any optimal solution, if it exists.
 
 Process:
 
