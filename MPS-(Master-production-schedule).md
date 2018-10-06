@@ -3,9 +3,12 @@ The master production program details how many final elements will be produced w
 **How many final elements must be produced?** and **when?**.
 
 Before knowing the method to make the master production program, you need to take into account certain aspects:
+
 **1**. The sum of the amounts in the one included in the MPS must be equal to those of the sales and operations plan,
-Because the MPS must be designed taking into account the production and sales capabilities of the company.
+because the MPS must be designed taking into account the production and sales capabilities of the company.
+
 **2.** Production quantities must be allocated efficiently over time. The planner must select lot sizes for each reference or SKU (**Stock-keeping unit**, which is the identification of the product in legible codes for computerized inventory control systems), considering various economic factors, such as preparation costs and inventory maintenance costs.
+
 **3.** The capacity limitations of the company, which is closely related to point 1. For example: The capacity of machines or labor, storage space or working capital, are some of the limitations that can determine the dates and amounts of the MPS.
 
 
@@ -16,7 +19,9 @@ For all the above, we can generalize certain steps of how to build an MPS, throu
 ## Development of an MPS
 
 The development of an MPS consists of basically two steps:
+
 **1.** Calculate projected inventory available.
+
 **2.** Determine the dates and magnitude of the production quantities of specific products.
 
 **Projected available inventory** is an estimate of the quantity of inventory available at the end of each period, once the demand has been satisfied.
