@@ -1,13 +1,28 @@
 # **MRP**
-(Manuel)
 
-## **Objectives **
+MRP is a simple system of calculating arithmetically the requirements of the input materials at different points of time based on actual production plan. MRP can also be defined as a planning and scheduling system to meet time-phased materials requirements for production operations.
 
-(Manuel)
+MRP is applicable in situations of multiple items with complex bills of materials. MRP is not useful for job shops or for continuous processes that are tightly linked.
+
+## **Objectives**
+
+* ### _Determine the quantity and timing of material requirements_: 
+You can use MRP to determine what to order (it checks the BOM), how much to order (it uses the lot size rule for the specific item), when to place the order (it looks at when the material is needed and backward-schedules to account for lead time), and when to schedule delivery (it schedules the material to arrive just as it is needed).
+
+* ### _Reduction in Inventory Cost_: 
+By providing the right quantity of material at right time to meet master production schedule, MRP tries to avoid the cost of excessive inventory.
+
+* ### _Inventory Management_:
+Ensure that materials are available at a moments notice. This eliminates the need for manual-entered data and is able to carry out material orders with ease. It also is able to alert the facility when products are ready to be delivered.
+
 
 ## **The Dependent and Independent Demand**
 
-(Manuel) 
+MRP is especially suited to manufacturing settings where the demand of many of the components and subassemblies depend on the demands of items that face external demands.  
+
+![](https://www.asprova.jp/mrp/glossary/en/fig/mrp_109.jpg)
+
+Demand for end items are independent. In contrast, demand for components used to manufacture end items depend on the demands for the end items. The distinctions between independent and dependent demands are important in classifying inventory items and in developing systems to manage items within each demand classification. MRP systems were developed to cope better with dependent demand items.
 
 ## **MRP System**
 ![](https://nptel.ac.in/courses/112107142/part3/mrp/image/fig1.jpg)
@@ -68,11 +83,6 @@ Feedback about the workloads of a certain area in order to balance accomplish al
 
 
 
-
-
-
-
-Mate
 
 
 > Gallego G., Material Requirement Planning, Columbia University, Obtained from: http://www.columbia.edu/~gmg2/4000/pdf/lect_06.pdf
