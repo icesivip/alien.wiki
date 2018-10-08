@@ -45,20 +45,10 @@
 <li><a href = "#documentation-comments">Documentation Comments</a></li>
 </ol>
 
-<li><a href ="#declarations">Declarations</a></li>
-<ol>
-<li><a href = "#number-per-line">Number per Line</a></li>
-<li><a href = "#initialization">Initialization</a></li>
-<li><a href = "#placement">Placement</a></li>
-<li><a href = "#placement">Class and Interface</a></li>
-</ol>
-
 <li><a href ="#statements">Statements</a></li>
 <ol>
 <li><a href = "#">Simple Statements</a></li>
 <li><a href = "#">Variable Declaration Statements</a></li>
-<li><a href = "#">Assignment statements</a></li>
-
 <li><a href = "#">return Statements</a></li>
 <li><a href = "#">Conditional Branching Statements</a></li>
 
@@ -186,13 +176,10 @@ An empty block should follow the Kernighan and Ritchie style:
 
 For empty blocks braces may be closed immediately after they are opened, with no characters or line break in between, only if they aren't part of a multi-block statement.
 
--3-
-
 ### Nonempty Blocks
 
 Nomempty blocks also follow the Kernighan and Ritchie style.
 
--4-
 
 ## Block Identation
 The ident increases by two for every new block or block-like construct. Once the block ends the indent goes back to the previous indent level.
@@ -334,4 +321,71 @@ Very short comments can appear on the same line as the code they describe, but s
 The // comment delimiter can comment out a complete line or only a partial line. It shouldn't be used on consecutive multiple lines for text comments; however, it can be used in consecutive multiple lines for commenting out sections of code.
 
 ## Documentation Comments
+See section: [3.ii.a Documentation Comments](https://github.com/icesivip/qsb/wiki/Code-Conventions-for-VIP-Projects:-Java.#documentation-comments)
+
+# Statements
+
+## Simple Statements
+Each line should contain at most one statement. 
+
+## Variable Declaration Statements
+See section: [4.v. Specific Constructs](https://github.com/icesivip/qsb/wiki/Code-Conventions-for-VIP-Projects:-Java.#specific-constructs)
+
+## return Statements
+A return statement with a value should not use parentheses unless they make the return value more obvious in some way.
+
+## Conditional Branching Statements
+
+### if Statements
+The if statements should have the following form:
+
+![](https://github.com/icesivip/qsb/blob/master/Images/if_statements.PNG?raw=true)
+
+### if-else Statements
+The if-else statements should have the following form:
+
+![](https://github.com/icesivip/qsb/blob/master/Images/if-else_statements.png?raw=true)
+
+### if else-if else Statements
+The if else-if else statements should have the following form:
+
+![](https://github.com/icesivip/qsb/blob/master/Images/if-else-if-else_statements.PNG?raw=true)
+
+## Iteration Statements
+
+### for Statements
+A for statement should have the following form:
+
+![](https://github.com/icesivip/qsb/blob/master/Images/for_statement.png?raw=true)
+
+An empty for statement should have the following form:
+
+![](https://github.com/icesivip/qsb/blob/master/Images/empty-for_statement.png?raw=true)
+
+### while Statements
+A while statement should have the following form:
+
+![](https://github.com/icesivip/qsb/blob/master/Images/while_statement.png?raw=true)
+
+An empty while statement should have the following form:
+
+![](https://github.com/icesivip/qsb/blob/master/Images/empty-while_statement.png?raw=true)
+
+## switch Statements
+A switch statement should have the following form:
+
+![](https://github.com/icesivip/qsb/blob/master/Images/switch_statement.png?raw=true)
+
+Every switch statement should include a default case. The break in the default case is redundant, but it prevents a fall-through error if later another case is added.
+
+## try-catch Statements
+A try-catch statement should have the following form:
+
+![](https://github.com/icesivip/qsb/blob/master/Images/try-catch_statement.png?raw=true)
+
+A try-catch statement may also be followed by finally, and it should have the following form: 
+
+![](https://github.com/icesivip/qsb/blob/master/Images/try-catch-finally_statement.png?raw=true)
+
+# Bibliography
 
