@@ -216,6 +216,7 @@ General rules to break an expression that doesn't fit on a single line:
 
 ## Whitespace
 
+### Blank Lines
 A blank line always has be used in the following circumstances:
 
 <ol>
@@ -223,4 +224,114 @@ A blank line always has be used in the following circumstances:
 <li>Between class and interface definitions</li>
 <li>Between methods</li>
 <li>Between logical sections inside a method to improve readability</li>
+<li>Before a block or a single line comment</li>
+<li>Between statements</li>
 </ol>
+
+Multiple consecutive blank lines are permitted, but not required.
+
+### Blank Spaces
+A blank space always has be used in the following circumstances:
+
+<ol>
+<li>Separating any reserved word,from an open parenthesis that follows it on that line</li>
+Note that a blank space should not be used between a method name and its opening parenthesis.
+<li>After commas in argument lists.</li>
+<li>Separating any reserved word, such as else or catch, from a closing curly brace (}) that precedes it on that line.</li>
+<li>On both sides of any binary or ternary operator. <strong> Except</strong> (.)</li>
+ Blank spaces should never separate unary operators such as unary minus, increment ("++"), and decrement ("--") from their operands.
+<li>Writing the expressions in a for statement</li>
+<li>On both sides of the double slash (//) that begins an end-of-line comment.</li>
+<li>Casts should be followed by a blank space. </li>
+</ol>
+
+
+## Specific Constructs
+
+### Variable Declarations
+
+#### One variable per declaration.<br/>
+Every variable declaration (field or local) declares only one variable: declarations such as int a, b; are not used. <br/>
+
+#### Iteration Statements 
+For iteration statements multiple variable declarations are acceptable in the header, and are <strong>required</strong> to be written in capital letters.<br/>
+
+#### Where to write the declaration
+Local variables are habitually declared at the start of their containing block or block-like construct.
+
+### Arrays
+
+#### Initializers
+Any array initializer may optionally be formatted as if it were a "block-like construct." 
+
+#### Declarations
+The square brackets form a part of the type, not the variable: String[] args, not String args[].
+
+# Naming Conventions
+
+## Common Rules
+Identifiers use only ASCII letters and digits, and, in a small number of cases noted below, underscores. 
+
+## Rules by Identifier
+<table>
+   <tr>
+       <td><strong>Identifier Type</strong></td>
+       <td><strong>Rules for Naming</strong></td>
+   </tr>
+   <tr>
+       <td>Packages</td>
+       <td>Package names are all lowercase ASCII letters, with consecutive words simply concatenated together (no underscores).</td>
+   </tr>
+   <tr>
+       <td>Classes</td>
+       <td>Classes names should be nouns, in mixed case with the first letter of each internal word capitalized.</td>
+   </tr>
+
+   <tr>
+       <td>Interfaces</td>
+       <td>Interface names may be nouns or noun phrases, but may sometimes be adjectives or adjective phrases instead. They should be capitalized like class names.</td>
+   </tr>
+
+   <tr>
+       <td>Methods</td>
+       <td>Method names are typically verbs or verb phrases, in mixed case with the first letter lowercase, with the first letter of each internal word capitalized.</td>
+   </tr>
+
+   <tr>
+       <td>Constants</td>
+       <td>Constant names should be all uppercase with words separated by underscores ("_"). </td>
+   </tr>
+
+   <tr>
+       <td>Variables</td>
+       <td>Variables names should be all lowercase, with the exception of variables in the header of iteration methods.  They should not start with underscore _ or dollar sign $ characters, and even though both are allowed we do not encourage them.</td>
+   </tr>
+
+   <tr>
+       <td> Parameters</td>
+       <td> Parameter names should be all lowercase. One-character parameter names in public methods should be avoided.</td>
+   </tr>
+</table>
+
+# Comments
+
+## Block Comments
+Block comments are used to provide descriptions of files, methods, data structures and algorithms. Block comments may be used at the beginning of each file and before each method. <br/>
+
+A block comment should be preceded by a blank line to set it apart from the rest of the code.
+
+## Single Line Comments
+Short comments can appear on a single line indented to the level of the code that follows. If a comment can't be written in a single line, it should follow the block comment format (see previous definition). <br/>
+
+A single-line comment should be preceded by a blank line. 
+
+## Trailing Comments
+
+Very short comments can appear on the same line as the code they describe, but should be shifted far enough to separate them from the statements. 
+
+## End of Line Comments
+
+The // comment delimiter can comment out a complete line or only a partial line. It shouldn't be used on consecutive multiple lines for text comments; however, it can be used in consecutive multiple lines for commenting out sections of code.
+
+## Documentation Comments
+
