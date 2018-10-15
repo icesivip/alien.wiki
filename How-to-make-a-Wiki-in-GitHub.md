@@ -14,7 +14,7 @@ Example:
 ### H2 Tittle: ## This is a secondary tittle
 ### H3 Tittle: ### this is a sub-topics tittle 
 
-## Licks and images.
+## Links and images.
 
 Like titles, if you want to insert a link or an image, you have to click in four or five buttons. In that moment will arise a square to type a link text or a URL. Then you have to clicked “ok” button and the link or images will insert in the text.
 
