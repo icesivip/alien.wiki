@@ -16,4 +16,4 @@ Algorithms and methods widely used for quantitative systems for business involvi
 Rapid prototype development, Iterative and incremental development, Open source development technologies, Bussiness inteligence.
 
 ## More information
-If you want further information feel free to contact us at [vip@icesi.edu.co](vip@icesi.edu.co).
+If you want further information feel free to contact us at vip@icesi.edu.co.
