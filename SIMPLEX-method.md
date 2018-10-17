@@ -10,9 +10,13 @@ Due to the lack of free technological tools that work as a support for teaching 
 
 ## **THEORETICAL FRAMEWORK**
 
-*  **Optimal solution**
+*  **Optimal Solution**
 
 It is the feasible solution where the objective function reaches the minimum or maximum value depending on the purpose of the problem. The optimal solution can be a globally optimal solution which means that there are no alternative feasible solutions with better values in the objective function.
+
+* **Multiple Optimal Solution*
+
+This special case can happen when the objective function is parallel to one of the constraints. It can be notice if in the z-row value for one or more non-basic variable is zero.
 
 *  **Basic Variable**
 
