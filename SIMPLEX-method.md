@@ -92,6 +92,18 @@ This method applies to problems with "greater-than" and "equality" constraints. 
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(1).jpg)
 
+*  **PART 1**
+
+![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(1).jpg)
+
+*  **PART 2**
+
+![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN2.jpg)
+
+*  **PART 3**
+
+![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(3).jpg)
+
 https://www.youtube.com/watch?v=pVWsXZh81IU
 minute 3
 http://www.sce.carleton.ca/faculty/chinneck/po/Chapter4.pdf
