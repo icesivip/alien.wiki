@@ -9,10 +9,10 @@
 <li><a href ="#objective-of-the-group">Objective of the group</a></li>
 <li><a href ="objective-of-the-method">Objective of the method</a></li>
 </ol>
-<li><a href ="#what is it?">THEORETICAL FRAMEWORK</a></li>
+<li><a href ="#theoretical-framework">THEORETICAL FRAMEWORK</a></li>
 <ol>
-<li><a href ="#what is it?">Feasible Solution</a></li>
-<li><a href ="#what is it?">Optimal Solution</a></li>
+<li><a href ="#--feasible-solution">Feasible Solution</a></li>
+<li><a href ="#--optimal-solution">Optimal Solution</a></li>
 <li><a href ="#what is it?">Multiple Optimal Solution</a></li>
 <li><a href ="#what is it?">Unbounded Solution</a></li>
 <li><a href ="#what is it?">Infeasible Solution</a></li>
