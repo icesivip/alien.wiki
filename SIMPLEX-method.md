@@ -1,3 +1,4 @@
+## **CONTENT**
 ## **SIMPLEX METHOD**
   
 *What is it?*
