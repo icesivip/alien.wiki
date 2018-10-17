@@ -6,6 +6,8 @@ It is an analithic method for solving problems of linear programming using algeb
 
 ## **OBJECTIVES**
 
+Due to the lack of free technological tools that work as a support for teaching industrial engineering's subjects, 
+
 ## **THEORETICAL FRAMEWORK**
 
 *  **Optimal solution**
