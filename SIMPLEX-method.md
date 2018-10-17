@@ -6,8 +6,8 @@
 </ol>
 <li><a href ="#what is it?">Objectives</a></li>
 <ol>
-<li><a href ="#what is it?">Objectives</a></li>
-<li><a href ="#what is it?">Objectives</a></li>
+<li><a href ="#what is it?">Objective of the group</a></li>
+<li><a href ="#what is it?">Objective of the method</a></li>
 </ol>
 <li><a href ="#what is it?">Theoretical framework</a></li>
 <ol>
