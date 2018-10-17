@@ -14,7 +14,7 @@
 <li><a href ="#--feasible-solution">Feasible Solution</a></li>
 <li><a href ="#--optimal-solution">Optimal Solution</a></li>
 <li><a href ="#what is it?">Multiple Optimal Solution</a></li>
-<li><a href ="#what is it?">Unbounded Solution</a></li>
+<li><a href ="#unbounded-solution">Unbounded Solution</a></li>
 <li><a href ="#what is it?">Infeasible Solution</a></li>
 <li><a href ="#what is it?">Basic Variable</a></li>
 <li><a href ="#what is it?">Non-basic Variable</a></li>
@@ -48,7 +48,7 @@ The iterative procedure followed in the Simplex method improves step by step the
 
 A solution where all the constraints are satisfied.
 
-* ### *  **Optimal Solution**
+* ###  **Optimal Solution**
 
 It is the feasible solution where the objective function reaches the minimum or maximum value depending on the purpose of the problem. The optimal solution can be a globally optimal solution which means that there are no alternative feasible solutions with better values in the objective function.
 
