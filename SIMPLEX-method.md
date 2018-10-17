@@ -11,6 +11,7 @@
 <li><a href ="#what is it?">Infeasible Solution</a></li>
 <li><a href ="#what is it?">Basic Variable</a></li>
 </ol>
+</ol>
 
 ## **SIMPLEX METHOD**
   
