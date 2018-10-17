@@ -16,6 +16,7 @@
 <li><a href ="#what is it?">Artificial Variable</a></li>
 <li><a href ="#what is it?">Big-M Method</a></li>
 </ol>
+<li><a href ="#what is it?">PROCESS</a></li>
 </ol>
 
 ## **SIMPLEX METHOD**
