@@ -8,7 +8,7 @@ It is an analithic method for solving problems of linear programming using algeb
 
 *Objective of the group:*
 
-Due to the lack of free technological tools that work as a support for teaching industrial engineering's subjects, the obective of the SIMPLEX method group of ALIEN, is to develop a module 
+Due to the lack of free technological tools that work as a support for teaching industrial engineering's subjects, the objective of the SIMPLEX method group of ALIEN is to develop a module that can be used for solving linear programming problems with more than two variables. This module is meant to be part of a program with different engineering techniques, which is hoped to be applied in education, for students to be aware of the scope of the engineering tools, understanding their importance in the industry and in real life situations. 
 
 ## **THEORETICAL FRAMEWORK**
 
