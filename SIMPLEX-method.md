@@ -16,11 +16,11 @@ It is the feasible solution where the objective function reaches the minimum or 
 
 *  **Basic Variable**
 
-Is a variable in the basic solution and whose value is not equal to zero.
+Is a variable in the basic solution (also called basis) and whose value is not equal to zero.
 
 *  **Non-basic Variable**
 
-Is a variable not in the basic solution and whose value is equal to zero.
+Is a variable not in the basic solution (also called basis) and whose value is equal to zero.
 
 
 This type of variable is always
