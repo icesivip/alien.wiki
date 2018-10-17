@@ -9,7 +9,7 @@
 <li><a href ="#what is it?">Objective of the group</a></li>
 <li><a href ="#what is it?">Objective of the method</a></li>
 </ol>
-<li><a href ="#what is it?">THEORETICAL FRAMEWORJ</a></li>
+<li><a href ="#what is it?">THEORETICAL FRAMEWORK</a></li>
 <ol>
 <li><a href ="#what is it?">Feasible Solution</a></li>
 <li><a href ="#what is it?">Optimal Solution</a></li>
