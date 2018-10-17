@@ -5,7 +5,7 @@
 <ol>
 <li>3.<a href ="#what is it?">Theoretical framework</a></li>
 <ol>
-<*><a href ="#what is it?">Feasible Solution</a></li>
+<li><a href ="#what is it?">Feasible Solution</a></li>
 <li><a href ="#what is it?">Optimal Solution</a></li>
 <li><a href ="#what is it?">Multiple Optimal Solution</a></li>
 <li><a href ="#what is it?">Unbounded Solution</a></li>
