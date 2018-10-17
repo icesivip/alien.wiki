@@ -15,9 +15,11 @@ Due to the lack of free technological tools that work as a support for teaching 
 It is the feasible solution where the objective function reaches the minimum or maximum value depending on the purpose of the problem. The optimal solution can be a globally optimal solution which means that there are no alternative feasible solutions with better values in the objective function.
 
 *  **Basic Variable**
+
 Is a variable whose value is not equal to zero.
 
 *  **Non-basic Variable**
+
 Is a variable whose value is equal to zero.
 
 
