@@ -11,8 +11,8 @@
 </ol>
 <li><a href ="#theoretical-framework">THEORETICAL FRAMEWORK</a></li>
 <ol>
-<li><a href ="#--feasible-solution">Feasible Solution</a></li>
-<li><a href ="#--optimal-solution">Optimal Solution</a></li>
+<li><a href ="#feasible-solution">Feasible Solution</a></li>
+<li><a href ="#optimal-solution">Optimal Solution</a></li>
 <li><a href ="#what is it?">Multiple Optimal Solution</a></li>
 <li><a href ="#unbounded-solution">Unbounded Solution</a></li>
 <li><a href ="#what is it?">Infeasible Solution</a></li>
