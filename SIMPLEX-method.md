@@ -90,7 +90,7 @@ This method applies to problems with "greater-than" and "equality" constraints. 
 
 ## **PROCESS**
 
-![]((MetodoSimplexToPL/Diagrama de flujo- IMAGEN (1).jpg))
+![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(1).jpg)
 
 https://www.youtube.com/watch?v=pVWsXZh81IU
 minute 3
