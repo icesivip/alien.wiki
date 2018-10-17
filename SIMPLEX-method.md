@@ -4,17 +4,17 @@
 <li>2.<a href ="#what is it?">Objectives</a></li>
 <li>3.<a href ="#what is it?">Theoretical framework</a><li>
 <ol>
-<li>a.<a href ="#what is it?">Feasible Solution</a><li>
+<li><a href ="#what is it?">Feasible Solution</a><li>
 <ol>
-<li>b.<a href ="#what is it?">Optimal Solution</a><li>
+<li><a href ="#what is it?">Optimal Solution</a><li>
 <ol>
-<li>c.<a href ="#what is it?">Multiple Optimal Solution</a><li>
+<li><a href ="#what is it?">Multiple Optimal Solution</a><li>
 <ol>
-<li>d.<a href ="#what is it?">Unbounded Solution</a><li>
+<li><a href ="#what is it?">Unbounded Solution</a><li>
 <ol>
-<li>e.<a href ="#what is it?">Infeasible Solution</a><li>
+<li><a href ="#what is it?">Infeasible Solution</a><li>
 <ol>
-<li>f.<a href ="#what is it?">Basic Variable</a><li>
+<li><a href ="#what is it?">Basic Variable</a><li>
 </ol>
 
 ## **SIMPLEX METHOD**
