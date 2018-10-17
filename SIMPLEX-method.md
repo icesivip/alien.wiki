@@ -4,7 +4,17 @@
 <li>2.<a href ="#what is it?">Objectives</a></li>
 <li>3.<a href ="#what is it?">Theoretical framework</a><li>
 <ol>
-<li>a.3.<a href ="#what is it?"Feasible Solution</a><li>
+<li>a.<a href ="#what is it?">Feasible Solution</a><li>
+<ol>
+<li>b.<a href ="#what is it?">Optimal Solution</a><li>
+<ol>
+<li>c.<a href ="#what is it?">Multiple Optimal Solution</a><li>
+<ol>
+<li>d.<a href ="#what is it?">Unbounded Solution</a><li>
+<ol>
+<li>e.<a href ="#what is it?">Infeasible Solution</a><li>
+<ol>
+<li>d.<a href ="#what is it?">Basic Variable</a><li>
 </ol>
 
 ## **SIMPLEX METHOD**
@@ -29,7 +39,6 @@ A solution where all the constraints are satisfied.
 
 It is the feasible solution where the objective function reaches the minimum or maximum value depending on the purpose of the problem. The optimal solution can be a globally optimal solution which means that there are no alternative feasible solutions with better values in the objective function.
 
-
 * **Multiple Optimal Solution**
 
 This special case occurs when the objective function is parallel to one of the constraints. It can be noticed if in the z-row value for one or more non-basic variable is zero. This value indicates that the non-basic variable can be made basic altering the value of the variable without changing the value of z.
@@ -41,7 +50,6 @@ This special case occurs if the value of a variable is increased indefinitely an
 * **Infeasible Solution**
 
 This special case occurs in the Big-M Method in which artificial variables are used. It can be noticed if at least one artificial variable has a value not equal to zero, the problem would not have a feasible solution because the artificial variables are introduced within an equality and in case of having a value different from 0, it would not be fulfilled.
-
 
 *  **Basic Variable**
 
