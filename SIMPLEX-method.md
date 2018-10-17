@@ -1,4 +1,6 @@
 ## **CONTENT**
+<li><a href ="#introduction">Introduction</a></li>
+
 ## **SIMPLEX METHOD**
   
 *What is it?*
