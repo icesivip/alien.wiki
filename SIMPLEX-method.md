@@ -10,6 +10,8 @@
 <li><a href ="#what is it?">Unbounded Solution</a></li>
 <li><a href ="#what is it?">Infeasible Solution</a></li>
 <li><a href ="#what is it?">Basic Variable</a></li>
+<li><a href ="#what is it?">Non-basic Variable</a></li>
+<li><a href ="#what is it?">Slack Variable</a></li>
 </ol>
 </ol>
 
