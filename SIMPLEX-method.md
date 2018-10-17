@@ -61,8 +61,6 @@ Is a variable in the basic solution (also called basis) and whose value is not e
 
 Is a variable not in the basic solution (also called basis) and whose value is equal to zero.
 
-
-This type of variable is always
 *  **Slack Variable**
 
 It is added to a less than or equal constraints in order to get a convenient equation for the simplex method, in this case, the convenient equation is an equality constraint.
