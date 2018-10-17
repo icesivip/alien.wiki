@@ -13,13 +13,13 @@
 <ol>
 <li><a href ="#feasible-solution">Feasible Solution</a></li>
 <li><a href ="#optimal-solution">Optimal Solution</a></li>
-<li><a href ="#what is it?">Multiple Optimal Solution</a></li>
+<li><a href ="#multiple-optimal-solution">Multiple Optimal Solution</a></li>
 <li><a href ="#unbounded-solution">Unbounded Solution</a></li>
-<li><a href ="#what is it?">Infeasible Solution</a></li>
-<li><a href ="#what is it?">Basic Variable</a></li>
-<li><a href ="#what is it?">Non-basic Variable</a></li>
-<li><a href ="#what is it?">Slack Variable</a></li>
-<li><a href ="#what is it?">Surplus Variable</a></li>
+<li><a href ="#infeasible-solution">Infeasible Solution</a></li>
+<li><a href ="#basic-variable">Basic Variable</a></li>
+<li><a href ="#non-basic-variable">Non-basic Variable</a></li>
+<li><a href ="#slack-variable">Slack Variable</a></li>
+<li><a href ="#surplus-variable">Surplus Variable</a></li>
 <li><a href ="#what is it?">Artificial Variable</a></li>
 <li><a href ="#what is it?">Big-M Method</a></li>
 </ol>
@@ -96,7 +96,7 @@ This method applies to problems with "greater-than" and "equality" constraints. 
 
 1. Adapt the model 
 
-2. Identify nature of constraints
+2. Identify the nature of constraints
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/constraints.PNG)
 http://www.phpsimplex.com/en/simplex_method_theory.htm#msimplex
