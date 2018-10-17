@@ -14,6 +14,7 @@
 <li><a href ="#what is it?">Slack Variable</a></li>
 <li><a href ="#what is it?">Surplus Variable</a></li>
 <li><a href ="#what is it?">Artificial Variable</a></li>
+<li><a href ="#what is it?">Big-M Method</a></li>
 </ol>
 </ol>
 
@@ -31,7 +32,7 @@ Due to the lack of free technological tools that work as a support for teaching 
 
 *Objective of the method:*
 
-The iterative procedure followed in the Simplex method improves step by step the solution obtained. The purpose of the method is to find the optimal solution that satisfy the constraints of a problem. It is used for maximizing profit, production, minimizing costs, resources, among others. 
+The iterative procedure followed in the Simplex method improves step by step the solution obtained. The purpose of the method is to find the optimal solution that satisfies the constraints of a problem. It is used for maximizing profit, production, minimizing costs, resources, among others. 
 
 ## **THEORETICAL FRAMEWORK**
 
