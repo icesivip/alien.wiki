@@ -72,27 +72,27 @@ Is a variable in the basic solution (also called basis) and whose value is not e
 
 Is a variable not in the basic solution (also called basis) and whose value is equal to zero.
 
-*  **Slack Variable**
+### *  **Slack Variable**
 
 It is added to a less than or equal constraints in order to get a convenient equation for the simplex method, in this case, the convenient equation is an equality constraint.
 
-*  **Surplus Variable**
+### *  **Surplus Variable**
 
 This type of variable is also called ‘Negative Slack Variable’. It is added to greater than or equal constraints in order to get a convenient equation for the simplex method, in this case, the convenient equation is an equality constraint.
 
-*  **Artificial Variable**
+### *  **Artificial Variable**
 
 This type of variable is used in the "Big M Method" and it is added to greater than or equal and equality constraints to get an initial solution to an LP problem.
 
-*  **Big M Method**
+### *  **Big M Method**
 
 This method applies to problems with "greater-than" and "equality" constraints. It does so by associating the constraints with large negative constants which would not be part of an optimal solution if it exists.
 
-## **PROCESS**
+# **PROCESS**
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo.jpg)
 
-*  **PART 1**
+### *  **PART 1**
 
 1. Adapt the model 
 
@@ -107,11 +107,11 @@ http://www.phpsimplex.com/en/simplex_method_theory.htm#msimplex
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(1).jpg)
 
-*  **PART 2**
+### *  **PART 2**
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN2.jpg)
 
-*  **PART 3**
+### *  **PART 3**
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(3).jpg)
 
