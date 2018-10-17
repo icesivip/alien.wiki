@@ -1,5 +1,5 @@
 ## **CONTENT**
-<li><a href ="#what is it?">What is it</a></li>
+<a href ="#what is it?">What is it</a>
 
 ## **SIMPLEX METHOD**
   
