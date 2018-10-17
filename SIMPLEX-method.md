@@ -22,6 +22,8 @@ This special case can happen when the objective function is parallel to one of t
 
 * **Unbounded Solution**
 
+This special case may happen if the value of a variable is increased indefinitely and the constraints are not violated. This means that the feasible region is unbounded at least in one direction. Therefore, the objective function value can be increased indefinitely because there is not a limit. This means that the problem has been poorly formulated or conceived. It can be notice if there is no positive ratio (the value is either negative or infinitive). This indicates that no variable is ready to leave the basis, though a variable is ready to enter.
+
 *  **Basic Variable**
 
 Is a variable in the basic solution (also called basis) and whose value is not equal to zero.
