@@ -1,6 +1,6 @@
 ## **CONTENT**
 
-<li>1. <a href ="#what is it?">What is it</a></li>
+<li>1. <a href ="#what is it?">What is it?</a></li>
 <li>2.<a href ="#what is it?">Objectives</a></li>
 <ol>
 <li>3.<a href ="#what is it?">Theoretical framework</a></li>
