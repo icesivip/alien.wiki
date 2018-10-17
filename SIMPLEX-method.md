@@ -1,9 +1,10 @@
 ## **CONTENT**
 
-1. <a href ="#what is it?">What is it</a>
+<li>1. <a href ="#what is it?">What is it</a></li>
 <li>2.<a href ="#what is it?">Objectives</a></li>
+<li>3.<a href ="#what is it?">Theoretical framework</a><li>
 <ol>
-3.<a href ="#what is it?">Theoretical framework</a>
+<li>a.3.<a href ="#what is it?"Feasible Solution</a><li>
 </ol>
 
 ## **SIMPLEX METHOD**
