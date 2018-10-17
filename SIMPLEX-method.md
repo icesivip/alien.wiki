@@ -12,6 +12,8 @@
 <li><a href ="#what is it?">Basic Variable</a></li>
 <li><a href ="#what is it?">Non-basic Variable</a></li>
 <li><a href ="#what is it?">Slack Variable</a></li>
+<li><a href ="#what is it?">Surplus Variable</a></li>
+<li><a href ="#what is it?">Artificial Variable</a></li>
 </ol>
 </ol>
 
