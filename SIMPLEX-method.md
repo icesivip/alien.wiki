@@ -9,11 +9,8 @@
 <li><a href ="#what is it?">Optimal Solution</a></li>
 <ol>
 <li><a href ="#what is it?">Multiple Optimal Solution</a></li>
-<ol>
 <li><a href ="#what is it?">Unbounded Solution</a></li>
-<ol>
 <li><a href ="#what is it?">Infeasible Solution</a></li>
-<ol>
 <li><a href ="#what is it?">Basic Variable</a></li>
 </ol>
 
