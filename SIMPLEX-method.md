@@ -38,13 +38,13 @@ It is an analytic method for solving problems of linear programming using algebr
 
 Due to the lack of free technological tools that work as a support for teaching industrial engineering's subjects, the objective of the SIMPLEX method group of ALIEN is to develop a module that can be used for solving linear programming problems with more than two variables. This module is meant to be part of a program with different engineering techniques, which is hoped to be applied in education, for students to be aware of the scope of the engineering tools, understanding their importance in the industry and in real life situations. 
 
- ###*Objective of the method:*
+### *Objective of the method:*
 
 The iterative procedure followed in the Simplex method improves step by step the solution obtained. The purpose of the method is to find the optimal solution that satisfies the constraints of a problem. It is used for maximizing profit, production, minimizing costs, resources, among others. 
 
-## **THEORETICAL FRAMEWORK**
+# **THEORETICAL FRAMEWORK**
 
-*  **Feasible solution**
+### *  **Feasible solution**
 
 A solution where all the constraints are satisfied.
 
@@ -52,7 +52,7 @@ A solution where all the constraints are satisfied.
 
 It is the feasible solution where the objective function reaches the minimum or maximum value depending on the purpose of the problem. The optimal solution can be a globally optimal solution which means that there are no alternative feasible solutions with better values in the objective function.
 
-* **Multiple Optimal Solution**
+### * **Multiple Optimal Solution**
 
 This special case occurs when the objective function is parallel to one of the constraints. It can be noticed if in the z-row value for one or more non-basic variable is zero. This value indicates that the non-basic variable can be made basic altering the value of the variable without changing the value of z.
 
