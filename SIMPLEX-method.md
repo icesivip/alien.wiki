@@ -91,8 +91,8 @@ This method applies to problems with "greater-than" and "equality" constraints. 
 ## **PROCESS**
 
 
-![](alien/MetodoSimplexToPL/Diagrama de flujo.vsdx)
-      
+![](https://github.com/icesivip/alien/MetodoSimplexToPL/Diagrama de flujo.vsdx)
+   
 
 https://www.youtube.com/watch?v=pVWsXZh81IU
 minute 3
