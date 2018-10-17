@@ -12,7 +12,7 @@ Due to the lack of free technological tools that work as a support for teaching 
 
 *  **Optimal solution**
 
-It is the feasible solution where the objective fuction reaches the minimum or maximum value depending on the purpose of the problem,
+It is the feasible solution where the objective function reaches the minimum or maximum value depending on the purpose of the problem. The optimal solution can be a globally optimal solution which means that there are no alternative feasible solutions with better values in the objective function.
 
 *  **Slack Variable**
 
