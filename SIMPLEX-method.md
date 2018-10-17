@@ -16,7 +16,7 @@ It is the feasible solution where the objective function reaches the minimum or 
 
 * **Multiple Optimal Solution*
 
-This special case can happen when the objective function is parallel to one of the constraints. It can be notice if in the z-row value for one or more non-basic variable is zero.
+This special case can happen when the objective function is parallel to one of the constraints. It can be notice if in the z-row value for one or more non-basic variable is zero. This value indicates that the non-basic variable can be made basic altering the value of the variable without changing the value of z.
 
 *  **Basic Variable**
 
@@ -34,7 +34,7 @@ It is added to a less than or equal constraints in order to get a convenient equ
 
 *  **Surplus Variable**
 
-This type of variable is also called ‘Negative Slack Variable’. It is added to greater than or equal  constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
+This type of variable is also called ‘Negative Slack Variable’. It is added to greater than or equal constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
 
 *  **Artificial Variable**
 
