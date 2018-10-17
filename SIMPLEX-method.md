@@ -1,7 +1,14 @@
 ## **CONTENT**
 <ol>
-<li> <a href ="#what is it?">What is it?</a></li>
+<li> <a href ="#what is it?">SIMPLEX METHOD</a></li>
+<ol>
+<li><a href ="#what is it?">What is it?</a></li>
+</ol>
 <li><a href ="#what is it?">Objectives</a></li>
+<ol>
+<li><a href ="#what is it?">Objectives</a></li>
+<li><a href ="#what is it?">Objectives</a></li>
+</ol>
 <li><a href ="#what is it?">Theoretical framework</a></li>
 <ol>
 <li><a href ="#what is it?">Feasible Solution</a></li>
