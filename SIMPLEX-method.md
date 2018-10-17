@@ -4,10 +4,10 @@
 <ol>
 <li><a href ="#what-is-it">What is it?</a></li>
 </ol>
-<li><a href ="#what is it?">OBJECTIVES</a></li>
+<li><a href ="#objectives">OBJECTIVES</a></li>
 <ol>
-<li><a href ="#what is it?">Objective of the group</a></li>
-<li><a href ="#what is it?">Objective of the method</a></li>
+<li><a href ="#objective-of-the-group">Objective of the group</a></li>
+<li><a href ="objective-of-the-method">Objective of the method</a></li>
 </ol>
 <li><a href ="#what is it?">THEORETICAL FRAMEWORK</a></li>
 <ol>
