@@ -20,10 +20,10 @@
 <li><a href ="#non-basic-variable">Non-basic Variable</a></li>
 <li><a href ="#slack-variable">Slack Variable</a></li>
 <li><a href ="#surplus-variable">Surplus Variable</a></li>
-<li><a href ="#what is it?">Artificial Variable</a></li>
-<li><a href ="#what is it?">Big-M Method</a></li>
+<li><a href ="#artificial-variable">Artificial Variable</a></li>
+<li><a href ="#big-m-method">Big-M Method</a></li>
 </ol>
-<li><a href ="#what is it?">PROCESS</a></li>
+<li><a href ="#process">PROCESS</a></li>
 </ol>
 
 # **SIMPLEX METHOD**
