@@ -14,7 +14,7 @@
 <ol>
 <li>e.<a href ="#what is it?">Infeasible Solution</a><li>
 <ol>
-<li>d.<a href ="#what is it?">Basic Variable</a><li>
+<li>f.<a href ="#what is it?">Basic Variable</a><li>
 </ol>
 
 ## **SIMPLEX METHOD**
