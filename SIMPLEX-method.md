@@ -1,7 +1,11 @@
 ## **CONTENT**
+<ol>
 1. <a href ="#what is it?">What is it</a>
+<ol>
 2.<a href ="#what is it?">Objectives</a>
+<ol>
 3.<a href ="#what is it?">Theoretical framework</a>
+</ol>
 
 ## **SIMPLEX METHOD**
   
