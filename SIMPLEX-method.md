@@ -44,47 +44,47 @@ The iterative procedure followed in the Simplex method improves step by step the
 
 # **THEORETICAL FRAMEWORK**
 
-### *  **Feasible solution**
+* ###   **Feasible solution**
 
 A solution where all the constraints are satisfied.
 
-### *  **Optimal Solution**
+* ### *  **Optimal Solution**
 
 It is the feasible solution where the objective function reaches the minimum or maximum value depending on the purpose of the problem. The optimal solution can be a globally optimal solution which means that there are no alternative feasible solutions with better values in the objective function.
 
-### * **Multiple Optimal Solution**
+* ###  **Multiple Optimal Solution**
 
 This special case occurs when the objective function is parallel to one of the constraints. It can be noticed if in the z-row value for one or more non-basic variable is zero. This value indicates that the non-basic variable can be made basic altering the value of the variable without changing the value of z.
 
-### * **Unbounded Solution**
+* ###  **Unbounded Solution**
 
 This special case occurs if the value of a variable is increased indefinitely and the constraints are not violated. This means that the feasible region is unbounded at least in one direction. Therefore, the objective function value can be increased indefinitely because there is not a limit. This means that the problem has been poorly formulated or conceived. It can be noticed if there is no positive ratio (the value is either negative or infinitive). This indicates that no variable is ready to leave the basis, though a variable is ready to enter.
 
-### * **Infeasible Solution**
+* ###  **Infeasible Solution**
 
 This special case occurs in the Big-M Method in which artificial variables are used. It can be noticed if at least one artificial variable has a value not equal to zero, the problem would not have a feasible solution because the artificial variables are introduced within an equality and in case of having a value different from 0, it would not be fulfilled.
 
-### *  **Basic Variable**
+* ###   **Basic Variable**
 
 Is a variable in the basic solution (also called basis) and whose value is not equal to zero.
 
-### *  **Non-basic Variable**
+* ###   **Non-basic Variable**
 
 Is a variable not in the basic solution (also called basis) and whose value is equal to zero.
 
-### *  **Slack Variable**
+* ###   **Slack Variable**
 
 It is added to a less than or equal constraints in order to get a convenient equation for the simplex method, in this case, the convenient equation is an equality constraint.
 
-### *  **Surplus Variable**
+* ###   **Surplus Variable**
 
 This type of variable is also called ‘Negative Slack Variable’. It is added to greater than or equal constraints in order to get a convenient equation for the simplex method, in this case, the convenient equation is an equality constraint.
 
-### *  **Artificial Variable**
+* ###   **Artificial Variable**
 
 This type of variable is used in the "Big M Method" and it is added to greater than or equal and equality constraints to get an initial solution to an LP problem.
 
-### *  **Big M Method**
+* ###  **Big M Method**
 
 This method applies to problems with "greater-than" and "equality" constraints. It does so by associating the constraints with large negative constants which would not be part of an optimal solution if it exists.
 
@@ -92,7 +92,7 @@ This method applies to problems with "greater-than" and "equality" constraints. 
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo.jpg)
 
-### *  **PART 1**
+* ###  **PART 1**
 
 1. Adapt the model 
 
@@ -107,11 +107,11 @@ http://www.phpsimplex.com/en/simplex_method_theory.htm#msimplex
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(1).jpg)
 
-### *  **PART 2**
+* ###   **PART 2**
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN2.jpg)
 
-### *  **PART 3**
+* ###   **PART 3**
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(3).jpg)
 
