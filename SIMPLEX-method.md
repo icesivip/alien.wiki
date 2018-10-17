@@ -44,19 +44,15 @@ Is a variable not in the basic solution (also called basis) and whose value is e
 This type of variable is always
 *  **Slack Variable**
 
-It is added to a less than or equal constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
+It is added to a less than or equal constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is an equality constraint.
 
 *  **Surplus Variable**
 
-This type of variable is also called ‘Negative Slack Variable’. It is added to greater than or equal constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
+This type of variable is also called ‘Negative Slack Variable’. It is added to greater than or equal constraints in order to get a convenient equation for the simplex method, in this case, the convenient equation is an equality constraint.
 
 *  **Artificial Variable**
 
 This type of variable is used in the "Big M Method" and it is added to greater than or equal and equality constraints to get an initial solution to an LP problem.
-
-*  **Feasible solution**
-
-A solution where all the constraints are satisfied. 
 
 *  **Big M Method**
 
