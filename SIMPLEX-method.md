@@ -1,6 +1,6 @@
 ## **CONTENT**
 <ol>
-<li> <a href ="#what is it?">SIMPLEX METHOD</a></li>
+<li> <a href ="#simplex-method">SIMPLEX METHOD</a></li>
 <ol>
 <li><a href ="#what is it?">What is it?</a></li>
 </ol>
