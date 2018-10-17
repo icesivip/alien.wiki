@@ -12,9 +12,14 @@ Due to the lack of free technological tools that work as a support for teaching 
 
 ## **THEORETICAL FRAMEWORK**
 
+*  **Feasible solution**
+
+A solution where all the constraints are satisfied.
+
 *  **Optimal Solution**
 
 It is the feasible solution where the objective function reaches the minimum or maximum value depending on the purpose of the problem. The optimal solution can be a globally optimal solution which means that there are no alternative feasible solutions with better values in the objective function.
+
 
 * **Multiple Optimal Solution**
 
@@ -23,6 +28,9 @@ This special case may happen when the objective function is parallel to one of t
 * **Unbounded Solution**
 
 This special case may happen if the value of a variable is increased indefinitely and the constraints are not violated. This means that the feasible region is unbounded at least in one direction. Therefore, the objective function value can be increased indefinitely because there is not a limit. This means that the problem has been poorly formulated or conceived. It can be notice if there is no positive ratio (the value is either negative or infinitive). This indicates that no variable is ready to leave the basis, though a variable is ready to enter.
+
+* **Infeasible Solution**
+
 
 *  **Basic Variable**
 
