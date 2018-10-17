@@ -94,11 +94,15 @@ This method applies to problems with "greater-than" and "equality" constraints. 
 
 *  **PART 1**
 
-1.	Adapt the model 
+1. Adapt the model 
 
-2.	Normalize constraints 
+2. Identify nature of constraints
 
-3.
+
+
+
+3. Normalize constraints 
+
 
 
 ![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(1).jpg)
