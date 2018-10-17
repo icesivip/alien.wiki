@@ -8,6 +8,8 @@ It is an analithic method for solving problems of linear programming using algeb
 
 *  **Optimal solution**
 
+It is the feasible solution where the objective fuction reaches the minimum or maximum value depending on the purpose of the problem,
+
 *  **Slack Variable**
 
 It is added to a less than or equal constraints in order to get a convenient equation for the simplex method, in this case the convenient equation is a equality constraint.
