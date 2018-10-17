@@ -31,7 +31,7 @@ This special case occurs if the value of a variable is increased indefinitely an
 
 * **Infeasible Solution**
 
-This special case occurs in the Big-M Method in which artificial variables are used. It can be noticed if at least one artificial variable has a value not equal to zero, the problem would not have a feasible solution because they are introduced within an equality and in case of having a value different from 0, it would not be fulfilled.
+This special case occurs in the Big-M Method in which artificial variables are used. It can be noticed if at least one artificial variable has a value not equal to zero, the problem would not have a feasible solution because the artificial variables are introduced within an equality and in case of having a value different from 0, it would not be fulfilled.
 
 
 *  **Basic Variable**
