@@ -98,8 +98,8 @@ This method applies to problems with "greater-than" and "equality" constraints. 
 
 2. Identify nature of constraints
 
-
-
+![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/constraints.PNG)
+http://www.phpsimplex.com/en/simplex_method_theory.htm#msimplex
 
 3. Normalize constraints 
 
