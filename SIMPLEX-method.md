@@ -24,7 +24,6 @@
 <li><a href ="#big-m-method">Big-M Method</a></li>
 </ol>
 <li><a href ="#process">PROCESS</a></li>
-</ol>
 <li><a href ="#examples">EXAMPLES</a></li>
 </ol>
 
