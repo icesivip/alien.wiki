@@ -16,4 +16,4 @@ _**Lot-for-lot (L4L):**_ Also called discrete order quantity. It generates plann
 
 _**Periods of supply (POS):**_ Lot size will be equal to the net requirements for a certain number of periods in the future.
 
-_** ():**_
+_**Fixed order quantity (FOQ):**_ 
