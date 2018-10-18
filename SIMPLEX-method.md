@@ -25,7 +25,7 @@
 </ol>
 <li><a href ="#process">PROCESS</a></li>
 </ol>
-5. <li><a href ="#examples">EXAMPLES</a></li>
+<li><a href ="#examples">EXAMPLES</a></li>
 </ol>
 
 # **SIMPLEX METHOD**
