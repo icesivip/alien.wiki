@@ -94,6 +94,8 @@ This method applies to problems with "greater-than" and "equality" constraints. 
 
 * ###  **PART 1**
 
+![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(1).jpg)
+
 1. Adapt the model 
 
 2. Identify the nature of constraints
@@ -102,10 +104,6 @@ This method applies to problems with "greater-than" and "equality" constraints. 
 http://www.phpsimplex.com/en/simplex_method_theory.htm#msimplex
 
 3. Normalize constraints 
-
-
-
-![](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/Diagrama%20de%20flujo%20-%20IMAGEN%20(1).jpg)
 
 * ###   **PART 2**
 
