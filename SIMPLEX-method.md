@@ -120,6 +120,8 @@ http://www.phpsimplex.com/en/simplex_method_theory.htm#msimplex
 
 [DUAL SIMPLEX METHOD PROBLEM](https://www.youtube.com/watch?v=KLHWtBpPbEc)
 
+# **BIBLIOGRAPHY**
+
 https://www.youtube.com/watch?v=pVWsXZh81IU
 minute 3
 http://www.sce.carleton.ca/faculty/chinneck/po/Chapter4.pdf
