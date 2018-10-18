@@ -123,7 +123,11 @@ http://www.phpsimplex.com/en/simplex_method_theory.htm#msimplex
 
 # **BIBLIOGRAPHY**
 
-https://www.youtube.com/watch?v=pVWsXZh81IU
-minute 3
-http://www.sce.carleton.ca/faculty/chinneck/po/Chapter4.pdf
+
+> Mirzaei, S., Special Cases of Linear Programming Problem-Part1:Degeneracy Condition, Obtained from: https://www.youtube.com/watch?v=pVWsXZh81IU (minute 3)
+
+> Chinneck, J.W., Practical Optimization: a Gentle introduction, Chapter 4, Obtained from: http://www.sce.carleton.ca/faculty/chinneck/po/Chapter4.pdf
+
+> PHP Simplex., Simplex method theory, Obtained from: http://www.phpsimplex.com/en/simplex_method_theory.htm#msimplex
+
 
