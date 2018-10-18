@@ -30,7 +30,8 @@
 
 # **SIMPLEX METHOD**
 
-[https://en.wikipedia.org/wiki/Simplex_algorithm](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/240px-Simplex-method-3-dimensions.png)
+[https://en.wikipedia.org/wiki/Simplex_algorithm]
+(https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/240px-Simplex-method-3-dimensions.png)
   
 ### *What is it?*
 
