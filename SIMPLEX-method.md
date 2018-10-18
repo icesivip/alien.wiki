@@ -34,6 +34,8 @@
 
 It is an analytic method for solving problems of linear programming using algebraic operations. This method provides a  strategy for evaluating the feasible results finding the optimal value of the objective function.
 
+![https://codeburst.io/optimizing-compilation-time-for-swift-code-e692376085a6](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/process.jpeg)
+
 # **OBJECTIVES**
 
 ### *Objective of the group:*
