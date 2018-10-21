@@ -39,7 +39,7 @@ It is an analytic method for solving problems of linear programming using algebr
 
 ### *Objective of the group:*
 
-Due to the lack of free technological tools that work as a support for teaching industrial engineering's subjects, the objective of the SIMPLEX method group of ALIEN is to design and develop a module that can be used for solving linear programming problems with more than two variables. This module is meant to be part of a program with different engineering techniques, which is hoped to be applied in education, for students to be aware of the scope of the engineering tools, understanding their importance in the industry and in real life situations. 
+Due to the lack of free technological tools that work as a support for teaching industrial engineering's subjects, the objective of SIMPOD group of ALIEN is to design and develop a module that can be used for solving linear programming problems with more than two variables. This module is meant to be part of a program with different engineering techniques, which is hoped to be applied in education, for students to be aware of the scope of the engineering tools, understanding their importance in the industry and in real life situations. 
 
 ![https://codeburst.io/optimizing-compilation-time-for-swift-code-e692376085a6](https://github.com/icesivip/alien/blob/master/MetodoSimplexToPL/process.jpeg)
 
